@@ -1,0 +1,94 @@
+
+.user-page {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.user-page h1 {
+    text-align: center;
+    color: #1f2937;
+    margin-bottom: 25px;
+}
+
+.user-form-container,
+.user-list-container {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.user-page h2 {
+    margin-bottom: 20px;
+    color: #374151;
+}
+
+.user-form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.user-form-container label {
+    font-weight: bold;
+    color: #374151;
+}
+
+.user-form-container input,
+.user-form-container select {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.user-form-container button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.user-form-container button:hover {
+    background: #1d4ed8;
+}
+
+.user-list-container {
+    overflow-x: auto;
+}
+
+.user-list-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.user-list-container th,
+.user-list-container td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.user-list-container th {
+    background: #2563eb;
+    color: white;
+}
+
+.delete-button {
+    background: #dc2626;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: #b91c1c;
+}
